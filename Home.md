@@ -5,8 +5,8 @@ building reputation (PR), or even saved for a rainy day -- all with various rest
 **[Github releases](https://github.com/JoeBostic/SpaceProgramFunding/releases)** \
 **[[How to Play]]** \
 **[GitHub Issues](https://github.com/JoeBostic/SpaceProgramFunding/issues)** \
-**[License](https://github.com/JoeBostic/SpaceProgramFunding/wiki/MIT-License)** \
-**Compatibility Issues** \
+**[[MIT License]]** \
+**[[Compatibility Issues]]** \
 **KSP Version : 1.7.x**
 ## What does this mod do?
 **Space Program Funding is designed for use with Career games. It has no purpose in Science or Sandbox games.**
