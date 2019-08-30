@@ -5,7 +5,8 @@ building reputation (PR), or even saved for a rainy day -- all with various rest
 **[Github releases](https://github.com/JoeBostic/SpaceProgramFunding/releases)** \
 **[[How to Play]]** \
 **[GitHub Issues](https://github.com/JoeBostic/SpaceProgramFunding/issues)** \
-**[[MIT License]]** \
+**[[MIT License]]** for code \
+**[[Creative Commons License]]** for icon \
 **[[Compatibility Issues]]** \
 **KSP Version : 1.7.x**
 ## What does this mod do?
