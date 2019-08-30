@@ -3,7 +3,7 @@ A mod for Kerbal Space Program that grants a funding allowance per month based o
 building reputation (PR), or even saved for a rainy day -- all with various restrictions and limitations. Play the game like a real Space Program!
 
 **[Github releases](https://github.com/JoeBostic/SpaceProgramFunding/releases)** \
-**[How to Use]** \
+**[[How to Play]]** \
 **[GitHub Issues](https://github.com/JoeBostic/SpaceProgramFunding/issues)** \
 **[License](https://github.com/JoeBostic/SpaceProgramFunding/wiki/MIT-License)** \
 **Compatibility Issues** \
