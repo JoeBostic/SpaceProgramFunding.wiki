@@ -1,6 +1,5 @@
 # Space Program Funding
-A mod for Kerbal Space Program that grants a funding allowance per month based on reputation. The funds can be spend on vessels, science points, 
-building reputation (PR), or even saved for a rainy day -- all with various restrictions and limitations. Play the game like a real Space Program!
+A mod for Kerbal Space Program that grants a funding allowance per month based on reputation. The funds can be spent on vessels, science points, building reputation (PR), or even saved for a big mission -- all with various benefits and limitations. Play the game like a real Space Program!
 
 **[Github releases](https://github.com/JoeBostic/SpaceProgramFunding/releases)** \
 **[[How to Play]]** \
