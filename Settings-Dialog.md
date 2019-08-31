@@ -102,3 +102,9 @@ This toggles the launch costs which is a one-time cost (paid at the next funding
 This factors in the costs that active mission have while the mission is active. This covers the staff, equipment, and office space that the Space Center bears. The cost is based as a value multiplied by the weight (per 100 tons) of the vessel. Big vessels require more maintenance than small vessels.
 
 > **Note:** A Space Program that has many active missions that have outlived their usefulness is inefficient. The game performance improves as well if these obsolete vessels are discarded. Win. Win.
+
+## Settings Defaults
+There are three buttons that let you load all settings from a respective configuration file. These are recommended settings for three kinds of playstyles.
+* Balanced: Play like an easier Space Program that has a large commercial component to offset costs. The experience is somewhat halfway between normal KSP and 'Normal' settings. Contracts are not modified, maintenance costs are reduced, and reputation decay is reduced.
+* Normal: This is the default way to play where funds primarily come from the Space Program funding and building reputation is the key. This is like NASA of old.
+* Hard: Money is tighter and playing with careful attention to costs is important. This is like NASA of today.
