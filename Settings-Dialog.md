@@ -91,9 +91,14 @@ If this toggle is on, then there is an ongoing maintenance cost for the Kerbal S
 
 The cost is calculated by taking the specified base cost and multiplying it by a factor based on the upgrade level. Upgrade level 1 (at game start), the factor is 0. At upgrade level 2, the factor is 2. At upgrade level 3, the factor is 4. For example, the Tracking Station with a cost of 3,000 would have a maintenance cost of 12,000 if upgraded to level 3. The Runway and the Launch-Pad have no maintenance cost!
 
-> **Note:** The main purpose of these costs is to keep pressure on maintaining a good reputation level increases as the game moves into mid and late-game stages.
+> **Note:** The main purpose of these costs is to keep pressure on maintaining a good reputation level as the game moves into mid and late-game stages.
 
 ### Launch Costs (per launch per level per 100t)?
-This toggles the launch costs which is a one-time cost when a vessel is launched. It represents the repair work need to clean up after a launch. The presumption is that large vessels (factors of 100 tons wet mass) cause more cleanup work and the cleanup work is more costly when the launch facility has been upgraded. Level 1 facility has a multiplier of 1. A level 2 facility has a multiplier of 2. A level 3 facility has a multiplier of 4. 
+This toggles the launch costs which is a one-time cost (paid at the next funding period) when a vessel is launched. It represents the repair work need to cleanup/repair after a launch. The presumption is that large vessels (factors of 100 tons wet mass) cause more cleanup/repair work and the work is more costly when the launch facility has been upgraded. Level 1 facility has a multiplier of 0. A level 2 facility has a multiplier of 2. A level 3 facility has a multiplier of 4. 
 
-> **Note:** The Runway typically has a cost value of zero since space-planes don't do any significant damage when taking off.
+> **Note:** The Runway typically has a cost value of zero since space-planes don't do any significant damage when taking off. Level 1 launch facilities are just fancy pieces of dirt and incur no launch costs. Yay for space-planes.
+
+### Enable monthly maintenance costs for vessels (per 100t)?
+This factors in the costs that active mission have while the mission is active. This covers the staff, equipment, and office space that the Space Center incurs. The cost is based as a value multiplied by the weight (per 100 tons) of the vessel. Big vessels require more maintenance than small vessels.
+
+> **Note:** A Space Program that has many active missions that have outlived their usefulness is inefficient. The game performance improves as well if these obsolete vessels are discarded. Win. Win.
