@@ -34,7 +34,7 @@ This, if true, means that non-discretionary spending that exceeds the funding le
 ### Stop Time-warp / Set KAC Alarm on funding period?
 This will cause an alarm clock event to be added to Kerbal Alarm Clock (if it is installed) for each budget period. 
 
-> **Note:** In the early game you will want to this to be true as missions are greatly affected by the funding interval. In the late game, the missions generally revolve around the big-project funding account so individual funding periods have less significance.
+> **Note:** In the early game you will want to this to be true as missions are greatly affected by the funding interval. In the late game, the missions generally revolve around the big-project funding account so individual funding periods have less significance so you will likely turn it off.
 
 ### Decay Reputation each funding period?
 This is the reputation decay that is applied each funding period. It will not decay below the minimum reputation level (see above). This decay is necessary to keep the Space Program Funding model from becoming overpowered due to reputation only moving upward.
@@ -70,3 +70,30 @@ This toggle makes it so that when a Kerbal dies or goes MIA there will be a repu
 This specifies how many nominal reputation points are lost when a Kerbal dies or goes MIA. Higher values represent how much the Kerbal Space Program is concerned about Kerbal life.
 
 > **Note:** If modeling NASA the value would be high, like 10-15. If modelling Soviet space agency, then a value of 0-5 would be more appropriate.
+
+### Big-Project multiple
+The Big-Project reserve account is capped at a multiple of the gross budget. The cap is determined by taking this value and dividing it into the current reputation. Thus if your reputation level is 800 and this value is 50, then the Big-Project fund can accumulate no larger than 28,160,000 (using default settings).
+
+> **Note:** This number should probably not be any lower than 50, which is rather generous as it is. The guiding factor is if you have mods installed that add very expensive parts far down the tech-tree. The Big-Project multiple should be set such that it can even be possible unlock or build a vessel that uses those parts.
+
+### Big-Project Fund Transfer Fee
+This is the fee (taken as a percentage cut) for any funds that are transferred to the Big-Project account. There is no fee to withdraw funds from that account.
+
+> **Note:** This percentage should be large. The penalty for using the Big-Project fund needs to be high enough to discourage just keeping the Big-Project diversion percent at maximum and thus undercut the very purpose of this mod. The money that flows in is "free" anyway, so a large processing fee shouldn't be an issue.
+
+### R&D cost per science point
+This is the conversion rate for when funds are diverted to making science points.
+
+> **Note:** This value is high enough that it doesn't make sense to create science points in the early game. In the late game, when funds are more plentiful, such diversion to science point gain could make sense.
+
+### Structure Maintenance Costs
+If this toggle is on, then there is an ongoing maintenance cost for the Kerbal Space Center. This represents the increased staff and equipment that upgraded facilities have. The cost depends on the structure and the upgrade level of that structure. 
+
+The cost is calculated by taking the specified base cost and multiplying it by a factor based on the upgrade level. Upgrade level 1 (at game start), the factor is 0. At upgrade level 2, the factor is 2. At upgrade level 3, the factor is 4. For example, the Tracking Station with a cost of 3,000 would have a maintenance cost of 12,000 if upgraded to level 3. The Runway and the Launch-Pad have no maintenance cost!
+
+> **Note:** The main purpose of these costs is to keep pressure on maintaining a good reputation level increases as the game moves into mid and late-game stages.
+
+### Launch Costs (per launch per level per 100t)?
+This toggles the launch costs which is a one-time cost when a vessel is launched. It represents the repair work need to clean up after a launch. The presumption is that large vessels (factors of 100 tons wet mass) cause more cleanup work and the cleanup work is more costly when the launch facility has been upgraded. Level 1 facility has a multiplier of 1. A level 2 facility has a multiplier of 2. A level 3 facility has a multiplier of 4. 
+
+> **Note:** The Runway typically has a cost value of zero since space-planes don't do any significant damage when taking off.
