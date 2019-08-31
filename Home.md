@@ -8,6 +8,10 @@ A mod for Kerbal Space Program that grants a funding allowance per month based o
 **[[Creative Commons License]]** for icon \
 **[[Compatibility Issues]]** \
 **KSP Version : 1.7.x**
+
+## Inspiration
+This mod was inspired by and based upon the excellent mod (MonthlyBudgets) by _severedsolo_. I liked how that mod changed the character of Career games and breathed new life into gameplay. Due to that mod no longer being supported and the many new features I wanted to add, this mod was created as a replacement.
+
 ## What does this mod do?
 **Space Program Funding is designed for use with Career games. It has no purpose in Science or Sandbox games.**
 
