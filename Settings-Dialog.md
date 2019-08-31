@@ -12,7 +12,7 @@ This is the constant that is multiplied by the Reputation Level to get the gross
 > **Note:** As an example in late-game, you might have a reputation of 800 and a multiplier of 2200 which yields a gross budget of 1,760,000. This isn't as large as it seems since the Space Center and vessel maintenance takes a cut and you will likely be diverting some funds to reputation gain to combat reputation decay since quick-contracts become rarer in the late game.
 
 ### Minimum Reputation
-When calculating Gross funding and also when applying reputation penalties, the game will consider this reputation level as the minimum. This isn't a large amount, but does provide a backstop against reputation going negative and to keep the early game moving a little faster. To prevent a potential death-spiral, set this to about 100 to generate enough funds to cover typical non-discretionary spending in the late game, but this will turbo-charge the early game, so be careful.
+When applying reputation penalties, the game will consider this reputation level as the minimum. This isn't a large amount, but does provide a backstop against reputation getting so low that the game enters a death-spiral. This should be large enough so that you can claw-back from a catastrophe even in the late-game. 150 is pretty good.
 
 > **Note:** There is a portion of Kerbal-kind that is so gung-ho over the Kerbal Space Program that no matter what happens they will be loyal fans and ensure some minimum funding gets allocated.
 
