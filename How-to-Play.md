@@ -26,7 +26,7 @@ Kerbal astronauts that are on assignment (i.e., not sitting idle in the Astronau
 Kerbal astronauts that are sitting idle in the Astronaut Complex also get paid, but at a lower rate. Their pay is calculated as a base wage multiplied by their experience level. This too is non-discretionary spending.
 
 ### Vessel Maintenance
-This is the ongoing cost for active vessels. Each vessel in flight is presumed to have some ground staff, office space, and equipment dedicated to that mission. The cost is derived from the weight of the vessel -- small vessels have a very small maintenance fee whereas large space stations require a proportionally larger maintenance fee.
+This is the ongoing cost for active vessels. Each vessel in flight is presumed to have some ground staff, office space, and equipment dedicated to that mission. The cost is derived from the weight of the vessel -- small vessels have a very small maintenance fee whereas large space stations require a proportionally larger maintenance fee. If you can launch and recover before the next funding period begins, then there will be no maintenance cost incurred. Yay for quick missions!
 
 ### Launch Costs
 This is the one-time costs for launching vessels that have occurred during the current funding period. The costs will be deducted at the start of the next funding period. This is a non-discretionary cost. It primarily covers repairing the damage incurred by a launch. The bigger (heavier) the vessel, the more damage there is to repair. Space planes that take off from the Runway generate no maintenance cost! It is presumed that wheels cause no significant damage. Yay Space planes!
