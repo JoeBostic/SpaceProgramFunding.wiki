@@ -35,13 +35,13 @@ This is the one-time costs for launching vessels that have occurred during the c
 Shows the total funding level if the budget period were to end right now. Of course the factors that affect this number can change between now and the start of the next funding period, so this is just an estimate. It is the Net Funding that is used when determining what you receive.
 
 ### Divert funds to Public Relations?
-This toggle lets you divert some funds to raising your reputation. The conversion rate is 10,000 funds for 1 reputation point. This is extremely inefficient in the early game when funds and reputation is low. It becomes more useful in the late game to help fight against reputation decay or to recover from unfortunate reputation hit such as if a Kerbal dies. Unless you have a specific reason to turn this option on, leave it off as performing contracts is generally the more effective way of raising reputation.
+This toggle lets you divert some net funds to raising your reputation. The conversion rate is 10,000 funds for 1 reputation point. This is extremely inefficient in the early game when funds and reputation is low. It becomes more useful in the late game to help fight against reputation decay or to recover from unfortunate reputation hit such as if a Kerbal dies. Unless you have a specific reason to turn this option on, leave it off as performing contracts is generally the more effective way of raising reputation.
 
 ### Funds Diverted (to reputation)
 This is a slider that lets you control how much of your net funding is diverted to raising your reputation. Don't use the slider to turn off this behavior, but rather use the above toggle.
 
 ### Divert funds to science research?
-This toggle lets you divert some funds to creating science points. The conversion rate is 10,000 funds for 1 science point. This is not very efficient and should only be used in the late game when funds are high and there are long periods where you are spending nothing and science points are in demand. Note: For every science point gained in this fashion you will lose one Reputation point. 
+This toggle lets you divert some net funds to creating science points. The conversion rate is 10,000 funds for 1 science point. This is not very efficient and should only be used in the late game when funds are high and there are long periods where you are spending nothing and science points are in demand. Note: For every science point gained in this fashion you will lose one Reputation point. 
 
 ### Funds Diverted (to science)
 This is a slider that lets you control how much of your net funding is diverted to creating science points. Don't use the slider to turn off this behavior, but rather use the above toggle.
