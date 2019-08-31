@@ -105,6 +105,6 @@ This factors in the costs that active mission have while the mission is active. 
 
 ## Settings Defaults
 There are three buttons that let you load all settings from a respective configuration file. These are recommended settings for three kinds of playstyles.
-* Balanced: Play like an easier Space Program that has a large commercial component to offset costs. The experience is somewhat halfway between normal KSP and 'Normal' settings. Contracts are not modified, maintenance costs are reduced, and reputation decay is reduced.
-* Normal: This is the default way to play where funds primarily come from the Space Program funding and building reputation is the key. This is like NASA of old.
-* Hard: Money is tighter and playing with careful attention to costs is important. This is like NASA of today.
+* **Balanced**: Play like an easier Space Program that has a large commercial component to offset costs. The experience is somewhat halfway between normal KSP and 'Normal' settings. Contracts are not modified, maintenance costs are reduced, and reputation decay is reduced.
+* **Normal**: This is the default way to play where funds primarily come from the Space Program funding and building reputation is the key. This is like NASA of old.
+* **Hard**: Money is tighter and playing with careful attention to costs is important. This is like NASA of today.
