@@ -19,4 +19,4 @@ The stock game plays out like a private commercial space program. This mod allow
 ## How do I use this mod?
 Play the career game normally. As your reputation rises, so will your bank account at the end of each month. Check out the [[detailed instructions|How to Play]] on what all the basic controls mean, how they function, and why you would change these to suit your changing goals.
 ## What do all the optional settings mean?
-The optional settings can be edited through a secondary in-game pop-up or edited in the configuration file(s) directly. They have a bewildering amount of powerful control. Before altering these, make sure you have a good understanding of what the effect will be. See the documentation for these settings.
+The optional settings can be edited through a secondary in-game pop-up or edited in the configuration file(s) directly. They allow a bewildering amount of powerful control. Before altering these, make sure you have a good understanding of what the effect will be. See [[the documentation|Settings Dialog]] for these settings.
