@@ -15,7 +15,7 @@ This is the license that the code is released under.
 This is the icon used in the game.
 
 ### `SpaceProgramFunding.version`
-The version control file.
+The version control file for the Automatic Version Checker mod.
 
 ### `Changelog.cfg`
 The list of changes for each release version.
