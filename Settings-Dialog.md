@@ -67,7 +67,7 @@ This toggle makes it so that when a Kerbal dies or goes MIA there will be a repu
 > **Note:** You generally want this toggle to be on as loss of Kerbals should be a big deal.
 
 ### Reputation Penalty (for Kerbal death)
-This specifies how many nominal reputation points are lost when a Kerbal dies or goes MIA. Higher values represent how much the Kerbal Space Program is concerned about Kerbal life.
+This specifies how many nominal reputation points are lost when a Kerbal dies or goes MIA. Higher values represent how much the Kerbal Space Program is concerned about Kerbal life. The way KSP handles reputation changes causes the penalty to hit much harder when the current reputation is higher! Losing a Kerbal can cause a large loss of funding.
 
 > **Note:** If modeling NASA the value would be high, like 10-15. If modelling Soviet space agency, then a value of 0-5 would be more appropriate.
 
