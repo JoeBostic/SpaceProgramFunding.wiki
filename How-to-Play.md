@@ -1,6 +1,6 @@
 Using this mod is largely a passive exercise. Just play the career game normally and you will receive funds each month (30 days). The funds you receive is directly a factor of your current reputation so complete missions and do World Firsts to raise your reputation level.
 
-Through the natural course of gameplay, your reputation will rise and thus the funds available to launch more advanced missions becomes available. There should be no imperative to complete contracts just for their money reward.
+Through the natural course of gameplay, your reputation will rise and thus the funds available to launch more advanced missions will rise to match. There should be no imperative to complete contracts just for their money reward.
 
 > Reputation is the currency of the Kerbal Space Program. Become the darling of the government and funds will flow. 
 
@@ -56,4 +56,4 @@ This is a slider that lets you control how much of your net funding is diverted 
 This is an optional button that will appear if you have funds in your big-project account. It lets you extract all the funds with a single click. There is no fee for this, but partial extraction from this budget is not allowed. It also shows how much is in your big-project account and how much it can hold.
 
 ### Settings button
-This brings up the settings dialog that shows and lets you edit all the underlying constants used by the mod. This exists only for hard core players as changing these numbers can have unexpected effects unless you really understand how they work. For a detailed explanation of each setting value, see the Settings Dialog documentation.
+This brings up the settings dialog that shows and lets you edit all the underlying constants used by the mod. This exists only for hard-core players as changing these numbers can have unexpected effects unless you really understand how they work. For a detailed explanation of each setting value, see the Settings Dialog documentation.
