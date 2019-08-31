@@ -74,7 +74,7 @@ This specifies how many nominal reputation points are lost when a Kerbal dies or
 ### Big-Project multiple
 The Big-Project reserve account is capped at a multiple of the gross budget. The cap is determined by taking this value and dividing it into the current reputation. Thus if your reputation level is 800 and this value is 50, then the Big-Project fund can accumulate no larger than 28,160,000 (using default settings).
 
-> **Note:** This number should probably not be any lower than 50, which is rather generous as it is. The guiding factor is if you have mods installed that add very expensive parts far down the tech-tree. The Big-Project multiple should be set such that it can even be possible unlock or build a vessel that uses those parts.
+> **Note:** This number should probably not be any lower than 50, which is rather generous as it is. The guiding factor is if you have mods installed that add very expensive parts far down the tech-tree. The Big-Project multiple should be set such that it can even be possible to unlock or build a vessel that uses those parts.
 
 ### Big-Project Fund Transfer Fee
 This is the fee (taken as a percentage cut) for any funds that are transferred to the Big-Project account. There is no fee to withdraw funds from that account.
@@ -99,6 +99,6 @@ This toggles the launch costs which is a one-time cost (paid at the next funding
 > **Note:** The Runway typically has a cost value of zero since space-planes don't do any significant damage when taking off. Level 1 launch facilities are just fancy pieces of dirt and incur no launch costs. Yay for space-planes.
 
 ### Enable monthly maintenance costs for vessels (per 100t)?
-This factors in the costs that active mission have while the mission is active. This covers the staff, equipment, and office space that the Space Center incurs. The cost is based as a value multiplied by the weight (per 100 tons) of the vessel. Big vessels require more maintenance than small vessels.
+This factors in the costs that active mission have while the mission is active. This covers the staff, equipment, and office space that the Space Center bears. The cost is based as a value multiplied by the weight (per 100 tons) of the vessel. Big vessels require more maintenance than small vessels.
 
 > **Note:** A Space Program that has many active missions that have outlived their usefulness is inefficient. The game performance improves as well if these obsolete vessels are discarded. Win. Win.
