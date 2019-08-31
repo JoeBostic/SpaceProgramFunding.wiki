@@ -96,7 +96,7 @@ The cost is calculated by taking the specified base cost and multiplying it by a
 ### Launch Costs (per launch per level per 100t)?
 This toggles the launch costs which is a one-time cost (paid at the next funding period) when a vessel is launched. It represents the repair work need to cleanup/repair after a launch. The presumption is that large vessels (factors of 100 tons wet mass) cause more cleanup/repair work and the work is more costly when the launch facility has been upgraded. Level 1 facility has a multiplier of 0. A level 2 facility has a multiplier of 2. A level 3 facility has a multiplier of 4. 
 
-> **Note:** The Runway typically has a cost value of zero since space-planes don't do any significant damage when taking off. Level 1 launch facilities are just fancy pieces of dirt and incur no launch costs. Yay for space-planes.
+> **Note:** The Runway typically has a cost value of zero since space-planes don't do any significant damage when taking off. Level 1 launch facilities are just fancy pieces of dirt and incur no launch costs.
 
 ### Enable monthly maintenance costs for vessels (per 100t)?
 This factors in the costs that active mission have while the mission is active. This covers the staff, equipment, and office space that the Space Center bears. The cost is based as a value multiplied by the weight (per 100 tons) of the vessel. Big vessels require more maintenance than small vessels.
