@@ -41,7 +41,7 @@ This toggle lets you divert some net funds to raising your reputation. The conve
 This is a slider that lets you control how much of your net funding is diverted to raising your reputation. Don't use the slider to turn off this behavior, but rather use the above toggle.
 
 ### Divert funds to science research?
-This toggle lets you divert some net funds to creating science points. The conversion rate is 10,000 funds for 1 science point. This is not very efficient and should only be used in the late game when funds are high and there are long periods where you are spending nothing and science points are in demand. Note: For every science point gained in this fashion you will lose one Reputation point. 
+This toggle lets you divert some net funds to creating science points. The conversion rate is 10,000 funds for 1 science point. This is not very efficient and should only be used in the late game when funds are high and there are long periods where you are spending little and science points are in demand. Note: For every science point gained in this fashion you will lose one Reputation point. 
 
 ### Funds Diverted (to science)
 This is a slider that lets you control how much of your net funding is diverted to creating science points. Don't use the slider to turn off this behavior, but rather use the above toggle.
