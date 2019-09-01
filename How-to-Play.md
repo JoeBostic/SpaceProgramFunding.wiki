@@ -37,6 +37,8 @@ Shows the total funding level if the budget period were to end right now. Of cou
 ### Divert funds to Public Relations?
 This toggle lets you divert some net funds to raising your reputation. The conversion rate is 10,000 funds for 1 reputation point. This is extremely inefficient in the early game when funds and reputation is low. It becomes more useful in the late game to help fight against reputation decay or to recover from unfortunate reputation hit such as if a Kerbal dies. Unless you have a specific reason to turn this option on, leave it off as performing contracts is generally the more effective way of raising reputation.
 
+> **NOTE:** Reputation points added follow the same diminishing returns behavior used throughout stock KSP. This means that adding reputation points when your reputation is already high will actually result in fewer points added than the nominal amount. For example, if you are at reputation level 800 and add 10 reputation points, only about 2 reputation points will actually be added. Diverting funds toward reputation can be very inefficient, but if the funds would otherwise be wasted, maybe it can be a good investment.
+
 ### Funds Diverted (to reputation)
 This is a slider that lets you control how much of your net funding is diverted to raising your reputation. Don't use the slider to turn off this behavior, but rather use the above toggle.
 
