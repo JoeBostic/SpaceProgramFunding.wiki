@@ -45,6 +45,8 @@ This is a slider that lets you control how much of your net funding is diverted 
 ### Divert funds to science research?
 This toggle lets you divert some net funds to creating science points. The conversion rate is 10,000 funds for 1 science point. This is not very efficient and should only be used in the late game when funds are high and there are long periods where you are spending little and science points are in demand. Note: For every science point gained in this fashion you will lose one Reputation point. 
 
+> **Note:** Reputation lost is in discrete points -- one point per science point. This is unlike other reputation changes that have diminishing returns effect that stock KSP uses. This means that researching 10 science points at reputation level 800 results in the same reputation loss (10 points) as if researched at a reputation level 100.
+
 ### Funds Diverted (to science)
 This is a slider that lets you control how much of your net funding is diverted to creating science points. Don't use the slider to turn off this behavior, but rather use the above toggle.
 
