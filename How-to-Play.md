@@ -34,6 +34,11 @@ This is the one-time costs for launching vessels that have occurred during the c
 ### Estimated Net Funding
 Shows the total funding level if the budget period were to end right now. Of course the factors that affect this number can change between now and the start of the next funding period, so this is just an estimate. It is the Net Funding that is used when determining what you receive.
 
+### Set Alarm-Clock on funding period?
+This will cause an alarm clock event to be added to Kerbal Alarm Clock (if it is installed) for each budget period. 
+
+> **Note:** In the early game you will want to this to be true as missions are greatly affected by the funding interval. In the late game, the missions generally revolve around the big-project funding account so individual funding periods have less significance so you will likely turn it off.
+
 ### Divert funds to Public Relations?
 This toggle lets you divert some net funds to raising your reputation. The conversion rate is 10,000 funds for 1 reputation point. This is extremely inefficient in the early game when funds and reputation is low. It becomes more useful in the late game to help fight against reputation decay or to recover from unfortunate reputation hit such as if a Kerbal dies. Unless you have a specific reason to turn this option on, leave it off as performing contracts is generally the more effective way of raising reputation.
 
