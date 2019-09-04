@@ -8,7 +8,7 @@ Through the natural course of gameplay, your reputation will rise and thus the f
 As you play the game, you will want to adjust some parameters. These parameters represent the decisions you would make if you were in charge of a real space program. The control dialog appears when you click the Mod's button.
 
 ### Next Funding Period
-Shows time until the next funding period. When that time expires, the funding logic will take place and funds will be deposited into your account according to the rules of the mod.
+Shows time until the next funding period. When that time expires, the funding logic will take place and funds will be deposited into your account according to the rules of the mod. That is, if your current balance is below the calculated funding level, your account will be topped up to match. If your current balance is above this amount, you receive nothing extra since the Kerbal government thinks you "already have enough."
 
 ### Current Reputation
 Shows your current reputation as a number. Your reputation number can go as high as 1000. For reference, the blue area of the game's reputation bar begins at 800. This number directly affects the Gross Budget calculation. Do contracts and perform World First's to raise your reputation.
