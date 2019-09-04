@@ -31,11 +31,6 @@ This, if true, means that non-discretionary spending that exceeds the funding le
 
 > **Note:** This setting defaults to false because there should be some real danger in letting your reputation get low. It makes the game more exciting when there are real consequences on the line.
 
-### Stop Time-warp / Set KAC Alarm on funding period?
-This will cause an alarm clock event to be added to Kerbal Alarm Clock (if it is installed) for each budget period. 
-
-> **Note:** In the early game you will want to this to be true as missions are greatly affected by the funding interval. In the late game, the missions generally revolve around the big-project funding account so individual funding periods have less significance so you will likely turn it off.
-
 ### Decay Reputation each funding period?
 This is the reputation decay that is applied each funding period. It will not decay below the minimum reputation level (see above). This decay is necessary to keep the Space Program Funding model from becoming overpowered due to reputation only moving upward.
 
