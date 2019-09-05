@@ -24,3 +24,14 @@ The stock game plays out like a private commercial space program. This mod allow
 Play the career game normally. As your reputation rises, so will your bank account at the end of each month. Check out the [[detailed instructions|How to Play]] on what all the basic controls mean, how they function, and why you would change these to suit your changing goals.
 ## What do all the optional settings mean?
 The optional settings can be edited through a secondary in-game pop-up or edited in the configuration file(s) directly. They allow a bewildering amount of powerful control. Before altering these, make sure you have a good understanding of what the effect will be. See [[the documentation|Settings Dialog]] for these settings.
+
+***
+# Reputation!
+This mod bases nearly everything on your Reputation level. It is important to know roughly how the stock game handles reputation changes. Reputation can go as high as 1000. The blue portion of the reputation gauge starts at 800. When reputation is added, the actual reputation added is _reduced_ by a factor that depends on your current reputation. When reputation is subtracted, the actual reputation subtracted is _increased_ in a similar fashion.
+
+> **For example:** If your current reputation is at 800 and you complete a contract that awards 10 reputation, the actual reputation added is about 2! If you failed a contract and it says it will reduce your reputation by 10, it would actually reduce your reputation by about 18!
+
+> **Another example:** If your current reputation is 100, then adding 10 points would actually only add about 9 points. Subtracting 10 points would actually subtract about 11 points.
+
+From these examples you can see that when your reputation is high, it becomes much harder to raise and very easy to lower. This mod uses this stock game algorithm for reputation changes. Keep that in mind when diverting funds toward reputation gain and any other reputation changing actions this mod carries out (such as when a Kerbal dies).
+***
