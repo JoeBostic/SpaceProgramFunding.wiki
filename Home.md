@@ -1,5 +1,5 @@
 # Space Program Funding
-A mod for Kerbal Space Program that grants a funding allowance per month based on reputation. The funds can be spent on vessels, science points, building reputation (PR), or even saved for a big mission -- all with various benefits and limitations. Play the game like a real Space Program!
+<img align="right" src="/JoeBostic/SpaceProgramFunding/wiki/images/ControlDialog.png"> A mod for Kerbal Space Program that grants a funding allowance per month based on reputation. The funds can be spent on vessels, science points, building reputation (PR), or even saved for a big mission -- all with various benefits and limitations. Play the game like a real Space Program!
 
 **[Github releases](https://github.com/JoeBostic/SpaceProgramFunding/releases)** \
 **[[How to Play]]** \
@@ -15,7 +15,7 @@ This mod was inspired by and based upon the excellent mod (MonthlyBudgets) by _s
 ## What does this mod do?
 **Space Program Funding is designed for use with Career games. It has no purpose in Science or Sandbox games.**
 
-Space Program Funding mod replaces the normal way of acquiring funds -- through completing contracts. Contracts are still available, but mostly have their fund rewards changed into reputation rewards. Funds are given to the player on a monthly basis according the player's reputation level. The calculation is a simple reputation number multiplied by a coefficient constant. Funding is handled like a government agency in that if your funds on hand are below the calculated amount, it will be topped up. If your funds are above this amount, you will receive no extra funds that month as "you already have enough".
+Space Program Funding mod replaces the normal way of acquiring funds -- through completing contracts. Contracts are still available, but mostly have their fund rewards changed into reputation rewards. World-First milestones have the fund reward converted into reputation reward. Funds are given to the player on a monthly basis according the player's reputation level. The calculation is a simple reputation number multiplied by a coefficient constant. Funding is handled like a government agency in that if your funds on hand are below the calculated amount, it will be topped up. If your funds are above this amount, you will receive no extra funds that month as "you already have enough".
 ## Why use this mod?
 The stock game plays out like a private commercial space program. This mod allows it to play out like a government agency. Think of it like Kerbal Aeronautics and Space Administration (KASA). You never really run out of money, but you also never have too much either. Saving for a big project is part of your strategic planning, but also you are encouraged to try experimental missions on a whim since there is a "use it or lose it" mentality with funds as the month end approaches. Funding stays a relevant part of gameplay even through the end-game. As a bonus, there is less need to run boring passenger contracts just to fund the more fun missions.
 ## How to install this mod?

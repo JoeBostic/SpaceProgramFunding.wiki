@@ -1,5 +1,11 @@
 # Space Program Funding Settings
-This dialog lets you control the underlying constants and behavior of the mod. Before making changes, read the documentation carefully as there could be non-obvious side effects that you should be aware of.
+<img align="right" src="/JoeBostic/SpaceProgramFunding/wiki/images/SettingsDialog.png"> This dialog lets you control the underlying constants and behavior of the mod. Before making changes, read the documentation carefully as there could be non-obvious side effects that you should be aware of.
+
+## Settings Defaults
+There are three buttons that let you load all settings from a respective configuration file. These are recommended settings for three kinds of playstyles.
+* **Balanced**: Play like an easier Space Program that has a large commercial component to offset costs. The experience is somewhat halfway between normal KSP and 'Normal' settings. Contracts are not modified, maintenance costs are reduced, and reputation decay is reduced.
+* **Normal**: This is the default way to play where funds primarily come from the Space Program funding and building reputation is the key. This is like NASA of old. It might even be a little bit easy, but that is the way I like to play so this is the default I normally use.
+* **Hard**: Money is tighter and playing with careful attention to costs is important. This is like NASA of today.
 
 ### Funding Interval
 Funds will be calculated and applied every 30 days by default. This allows you to change the number of days for each funding period. The days are calculated from the home system and is correct even if you have some mod that changes the home system rotation rate. 
@@ -66,6 +72,9 @@ This specifies how many nominal reputation points are lost when a Kerbal dies or
 
 > **Note:** If modeling NASA the value would be high, like 10-15. If modelling Soviet space agency, then a value of 0-5 would be more appropriate.
 
+### Is Big-Project savings account allowed?
+This flag controls if diverting funds into a big-project account (think of it like a savings-account) is allowed. Normally, you want this to be true unless you are using this mod as an augment to normal gameplay and want funds to still mostly come from contracts. In that case, this mod serves as a back-stop to running out of funds, but is not the primary driver of big-project funding.
+
 ### Big-Project multiple
 The Big-Project reserve account is capped at a multiple of the gross budget. The cap is determined by taking this value and dividing it into the current reputation. Thus if your reputation level is 800 and this value is 50, then the Big-Project fund can accumulate no larger than 28,160,000 (using default settings).
 
@@ -75,6 +84,12 @@ The Big-Project reserve account is capped at a multiple of the gross budget. The
 This is the fee (taken as a percentage cut) for any funds that are transferred to the Big-Project account. There is no fee to withdraw funds from that account.
 
 > **Note:** This percentage should be large. The penalty for using the Big-Project fund needs to be high enough to discourage just keeping the Big-Project diversion percent at maximum and thus undercut the very purpose of this mod. The money that flows in is "free" anyway, so a large processing fee shouldn't be an issue.
+
+### Is diverting funds to create science points allowed?
+For a more pure gameplay experience, you might want to turn this option, to convert funds into science points, off. Generally, science is extra plentiful in the stock game as it is.
+
+### Is deverting funds to increase reputation allowed?
+This controls whether the option to convert funds into reputation points is allowed. It is recommended to keep this turned on to represent funding that naturally goes toward public-relations as in a real space program. In the early game, this is not as useful, but in the late game where you are time-warping for transfer windows and interplanetary travel, it becomes useful to use this feature to prop up your reputation level.
 
 ### R&D cost per science point
 This is the conversion rate for when funds are diverted to making science points.
@@ -98,8 +113,3 @@ This factors in the costs that active mission have while the mission is active. 
 
 > **Note:** A Space Program that has many active missions that have outlived their usefulness is inefficient. The game performance improves as well if these obsolete vessels are discarded. Win. Win.
 
-## Settings Defaults
-There are three buttons that let you load all settings from a respective configuration file. These are recommended settings for three kinds of playstyles.
-* **Balanced**: Play like an easier Space Program that has a large commercial component to offset costs. The experience is somewhat halfway between normal KSP and 'Normal' settings. Contracts are not modified, maintenance costs are reduced, and reputation decay is reduced.
-* **Normal**: This is the default way to play where funds primarily come from the Space Program funding and building reputation is the key. This is like NASA of old. It might even be a little bit easy, but that is the way I like to play so this is the default I normally use.
-* **Hard**: Money is tighter and playing with careful attention to costs is important. This is like NASA of today.
