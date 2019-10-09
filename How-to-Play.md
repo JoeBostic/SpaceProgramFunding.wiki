@@ -1,4 +1,4 @@
-Using this mod is largely a passive exercise. Just play the career game normally and you will receive funds each month (30 days). The funds you receive is directly a factor of your current reputation so complete missions and do World Firsts to raise your reputation level.
+<img align="right" src="/JoeBostic/SpaceProgramFunding/wiki/images/ControlDialog.png"> Using this mod is largely a passive exercise. Just play the career game normally and you will receive funds each month (30 days). The funds you receive is directly a factor of your current reputation so complete missions and do World Firsts to raise your reputation level.
 
 Through the natural course of gameplay, your reputation will rise and thus the funds available to launch more advanced missions will rise to match. There should be no imperative to complete contracts just for their money reward.
 
